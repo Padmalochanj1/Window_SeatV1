@@ -76,3 +76,14 @@
 body.xperience-open{overflow:hidden}
 @media(max-width:760px){.xperience-btn{top:14px;right:14px;padding:8px 12px;font-size:10px}.xperience-screen{padding:10px}.xperience-content{border-radius:22px;padding:22px;overflow-y:auto}.xperience-grid{grid-template-columns:1fr}.xperience-main-card{min-height:350px}.xperience-header{margin-bottom:28px}.xperience-header h1{font-size:42px}.xperience-time strong{font-size:72px;letter-spacing:-3px}.xperience-card{padding:19px}}
 @media(prefers-reduced-motion:reduce){.xperience-screen,.xperience-content,.xperience-btn,.xperience-card{transition:none}}
+.nav-back {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+
+    .nav-back:hover {
+      text-decoration: underline;
+    }
