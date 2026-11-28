@@ -3,8 +3,8 @@
    Optional background train layer: disabled until a valid video ID is supplied.
 */
 const RAINY_TRAIN_YOUTUBE = {
-  musicPlaylistId: 'PLEyzK5ZPrgtI',
-  musicPlaylistUrl: 'https://music.youtube.com/playlist?list=PLEyzK5ZPrgtI',
+  musicPlaylistId: 'PLY-pFxdUuNl0',
+  musicPlaylistUrl: 'https://music.youtube.com/playlist?list=PLY-pFxdUuNl0',
   // Add the train-sound video's YouTube ID here when you want the separate layer enabled.
   trainVideoId: '',
   trainVolume: 20
